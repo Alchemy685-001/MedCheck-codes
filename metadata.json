@@ -1,0 +1,6 @@
+{
+  "name": "MedCheck",
+  "description": "Upload a photo of a medicine package to inspect product details, expiry and batch markings, photo readability, and visual red flags. Not medical advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
